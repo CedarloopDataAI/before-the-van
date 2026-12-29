@@ -1,0 +1,100 @@
+{
+  "level": "hard",
+  "seed": 42,
+  "policy": "planner",
+  "moves": [
+    {
+      "op": "check",
+      "ticket": "P71"
+    },
+    {
+      "op": "review",
+      "ticket": "P71",
+      "rev": 5
+    },
+    {
+      "op": "check",
+      "ticket": "P12"
+    },
+    {
+      "op": "check",
+      "ticket": "P79"
+    },
+    {
+      "op": "check",
+      "ticket": "P82"
+    },
+    {
+      "op": "review",
+      "ticket": "P82",
+      "rev": 7
+    },
+    {
+      "op": "check",
+      "ticket": "P94"
+    },
+    {
+      "op": "review",
+      "ticket": "P94",
+      "rev": 6
+    },
+    {
+      "op": "check",
+      "ticket": "P35"
+    },
+    {
+      "op": "check",
+      "ticket": "P37"
+    },
+    {
+      "op": "check",
+      "ticket": "P53"
+    },
+    {
+      "op": "check",
+      "ticket": "P92"
+    },
+    {
+      "op": "start"
+    },
+    {
+      "op": "print",
+      "ticket": "P79",
+      "rev": 3
+    },
+    {
+      "op": "print",
+      "ticket": "P37",
+      "rev": 1
+    },
+    {
+      "op": "print",
+      "ticket": "P92",
+      "rev": 2
+    },
+    {
+      "op": "close"
+    }
+  ],
+  "receipt": {
+    "complete": true,
+    "pass": true,
+    "violations": 0,
+    "packed": [
+      "P79",
+      "P37",
+      "P92"
+    ],
+    "sheets_left": {
+      "Ivory": 130,
+      "Kraft": 130
+    },
+    "minutes_used": 26,
+    "contribution": 223,
+    "optimum": 223,
+    "missed_value": 0,
+    "ratio": 1.0,
+    "score": 100.0,
+    "problem": null
+  }
+}

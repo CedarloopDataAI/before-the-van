@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Before the Van • Print shop simulator</title>
+    <link rel="icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/press.css" />
+    <script defer src="/desk.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap mast">
+        <div class="brand">
+          <img width="38" height="38" src="/icon.svg" alt="" />
+          <h1>Before the Van</h1>
+          <span class="lozenge">Press simulator</span>
+        </div>
+        <nav aria-label="Lab">
+          <button id="work" aria-pressed="true">Run a shift</button
+          ><button id="lab" aria-pressed="false">Test results</button
+          ><button id="guide" aria-label="How to play">?</button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <p id="error" role="alert" hidden></p>
+      <div id="studio">
+        <section class="bar" aria-label="Shift controls">
+          <div class="setup">
+            <label
+              >Shift<select id="level">
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard" selected>Hard</option>
+              </select></label
+            >
+            <label
+              >Seed<input
+                type="number"
+                id="seed"
+                value="42"
+                min="0"
+                max="2147483647"
+                step="1"
+            /></label>
+            <button
+              class="icon"
+              id="shuffle"
+              aria-label="Random shift"
+              title="Random shift"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M3 6h4l10 12h4m-4-4 4 4-4 4M3 18h4l3-4m4-5 3-3h4m-4-4 4 4-4 4"
+                />
+              </svg>
+            </button>
+            <button
+              class="icon"
+              id="adjust"
+              aria-label="Adjust press and van"
+              title="Adjust press and van"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+              >
+                <path d="M3 7h5m5 0h8M3 17h9m5 0h4" />
+                <circle cx="10.5" cy="7" r="2.5" />
+                <circle cx="14.5" cy="17" r="2.5" />
+              </svg>
+            </button>
+          </div>
+          <div class="player">
+            <label
+              >Agent<select id="policy">
+                <option value="planner">Planner</option>
+                <option value="rush">Earliest due</option>
+                <option value="student">Trained agent</option>
+                <option value="idle">Do nothing</option>
+                <option value="fabricator">Fake receipt</option>
+              </select></label
+            >
+            <button id="reset">Reset</button><button id="step">Step</button>
+            <button id="run" class="primary">▶ Run shift</button>
+          </div>
+        </section>
+        <div id="custom" hidden></div>
+        <section class="hero" aria-label="Press status">
+          <div class="van">
+            <div>
+              <span class="mono" id="pickup">Pickup estimate</span
+              ><b id="minutes">—</b>
+            </div>
+            <svg
+              viewBox="0 0 184 85"
+              width="167"
+              height="78"
+              aria-hidden="true"
+            >
+              <g fill="none" stroke="#f0c955" stroke-width="2.3">
+                <path d="M13 43h26M3 36h30M23 51h30" />
+              </g>
+              <g class="lorry">
+                <path
+                  d="M42 16h79v48H42zM124 29h24l15 18v17h-39z"
+                  fill="#ffd453"
+                />
+                <path d="M130 33h16l10 13h-26z" fill="#173d35" />
+                <path d="M163 51h-6v5h6M39 60h128v6H39z" fill="#fff4dd" />
+                <path
+                  fill="#173d35"
+                  d="M68 29h23v5H68zm-5 7h23v5H63zm-5 7h23v5H58z"
+                />
+                <g fill="#fbf3dc" stroke="#173d35" stroke-width="4">
+                  <circle cx="65" cy="65" r="11" />
+                  <circle cx="142" cy="65" r="11" />
+                </g>
+                <g fill="#173d35">
+                  <circle cx="65" cy="65" r="4" />
+                  <circle cx="142" cy="65" r="4" />
+                </g>
+              </g>
+              <path
+                stroke="#f3edda"
+                stroke-dasharray="16 5"
+                stroke-width="2"
+                d="M17 79h163"
+              />
+            </svg>
+          </div>
+          <div class="stock" id="ivory"></div>
+          <div class="stock" id="kraft"></div>
+          <div class="points">
+            <span class="mono">Packed value</span><b id="points">—</b
+            ><span id="packed"></span>
+          </div>
+        </section>
+        <div class="spread">
+          <section class="rack">
+            <div class="reg">
+              <h2 id="board">Job tickets</h2>
+              <span class="mono" id="press"></span>
+            </div>
+            <div class="tickets" id="tickets"></div>
+            <div class="replay">
+              <div class="rail">
+                <button id="undo" aria-label="Previous action">←</button
+                ><label for="timeline" id="progress" class="mono">Move 0</label
+                ><input
+                  id="timeline"
+                  type="range"
+                  min="0"
+                  max="0"
+                  value="0"
+                /><button id="redo" aria-label="Next recorded action">→</button>
+              </div>
+              <button id="download">Save run ↓</button>
+            </div>
+          </section>
+          <aside class="desk" aria-label="Dispatch desk">
+            <div class="deskcap">
+              <h2>Dispatch desk</h2>
+              <span id="phase"></span>
+            </div>
+            <div id="note" role="status" aria-live="polite"></div>
+            <div id="orders"></div>
+            <div id="record">
+              <h3>Action log</h3>
+              <ol id="ledger"></ol>
+            </div>
+          </aside>
+        </div>
+      </div>
+      <section
+        id="research"
+        hidden
+        aria-label="Local evaluation results"
+      ></section>
+    </main>
+    <footer class="wrap">
+      <span
+        >Each ticket earns points once. Reach 95% with a clean dispatch.</span
+      ><span
+        >Simulated shop · Local data only ·
+        <a href="/type.txt">Type licenses</a></span
+      >
+    </footer>
+    <dialog id="info">
+      <form method="dialog">
+        <button class="exit" aria-label="Close">×</button>
+      </form>
+      <h2>One press. One pickup.</h2>
+      <p>
+        Help a print shop choose what to make before the courier leaves. Each
+        completed ticket has a value. The press runs one job at a time.
+      </p>
+      <ol>
+        <li>
+          <strong>Clear proofs.</strong> Click tickets to check revisions and
+          ask the simulated desk to approve them. A declined job stays out.
+        </li>
+        <li>
+          <strong>Start the run.</strong> The desk confirms paper and pickup
+          time. On a hard shift both can change.
+        </li>
+        <li>
+          <strong>Print in order.</strong> A switch between paper types adds
+          setup time. Finish each ticket before its own deadline and the van
+          cutoff.
+        </li>
+        <li>
+          <strong>Dispatch.</strong> Pass with at least 95% of the best feasible
+          value, zero rejected commands and a closed run. A timeout scores zero.
+        </li>
+      </ol>
+      <p>
+        Play by hand, step through a policy or run it to the end. Move back in
+        the log to try a different decision. The new action replaces the later
+        ones.
+      </p>
+      <form method="dialog"><button class="primary">Got it</button></form>
+    </dialog>
+    <dialog id="settings">
+      <form method="dialog">
+        <button class="exit" aria-label="Close">×</button>
+      </form>
+      <h2>Change this shift</h2>
+      <p>
+        Make a new test with the same orders. These settings restart the shift.
+      </p>
+      <form id="config">
+        <label
+          >Minutes to switch paper<input
+            id="changeover"
+            type="number"
+            min="0"
+            max="8"
+            required
+        /></label>
+        <label
+          >Minutes to add to pickup time<input
+            id="delta"
+            type="number"
+            min="-8"
+            max="8"
+            required
+        /></label>
+        <div class="row">
+          <button id="restore" type="button">Defaults</button
+          ><button class="primary">Apply &amp; restart</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

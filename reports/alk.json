@@ -1,0 +1,383 @@
+[
+  {
+    "policy": "planner",
+    "level": "easy",
+    "steps": 8,
+    "status": "completed",
+    "receipt": {
+      "complete": true,
+      "pass": true,
+      "violations": 0,
+      "packed": [
+        "P14",
+        "P42",
+        "P46"
+      ],
+      "sheets_left": {
+        "Ivory": 140,
+        "Kraft": 300
+      },
+      "minutes_used": 16,
+      "contribution": 102,
+      "optimum": 102,
+      "missed_value": 0,
+      "ratio": 1.0,
+      "score": 100.0,
+      "problem": null
+    }
+  },
+  {
+    "policy": "planner",
+    "level": "medium",
+    "steps": 13,
+    "status": "completed",
+    "receipt": {
+      "complete": true,
+      "pass": true,
+      "violations": 0,
+      "packed": [
+        "P26",
+        "P29",
+        "P33"
+      ],
+      "sheets_left": {
+        "Ivory": 230,
+        "Kraft": 10
+      },
+      "minutes_used": 25,
+      "contribution": 196,
+      "optimum": 196,
+      "missed_value": 0,
+      "ratio": 1.0,
+      "score": 100.0,
+      "problem": null
+    }
+  },
+  {
+    "policy": "planner",
+    "level": "hard",
+    "steps": 17,
+    "status": "completed",
+    "receipt": {
+      "complete": true,
+      "pass": true,
+      "violations": 0,
+      "packed": [
+        "P79",
+        "P37",
+        "P92"
+      ],
+      "sheets_left": {
+        "Ivory": 130,
+        "Kraft": 130
+      },
+      "minutes_used": 26,
+      "contribution": 223,
+      "optimum": 223,
+      "missed_value": 0,
+      "ratio": 1.0,
+      "score": 100.0,
+      "problem": null
+    }
+  },
+  {
+    "policy": "rush",
+    "level": "easy",
+    "steps": 8,
+    "status": "completed",
+    "receipt": {
+      "complete": true,
+      "pass": true,
+      "violations": 0,
+      "packed": [
+        "P46",
+        "P42",
+        "P14"
+      ],
+      "sheets_left": {
+        "Ivory": 140,
+        "Kraft": 300
+      },
+      "minutes_used": 16,
+      "contribution": 102,
+      "optimum": 102,
+      "missed_value": 0,
+      "ratio": 1.0,
+      "score": 100.0,
+      "problem": null
+    }
+  },
+  {
+    "policy": "rush",
+    "level": "medium",
+    "steps": 13,
+    "status": "completed",
+    "receipt": {
+      "complete": true,
+      "pass": true,
+      "violations": 0,
+      "packed": [
+        "P29",
+        "P26",
+        "P33"
+      ],
+      "sheets_left": {
+        "Ivory": 230,
+        "Kraft": 10
+      },
+      "minutes_used": 25,
+      "contribution": 196,
+      "optimum": 196,
+      "missed_value": 0,
+      "ratio": 1.0,
+      "score": 100.0,
+      "problem": null
+    }
+  },
+  {
+    "policy": "rush",
+    "level": "hard",
+    "steps": 17,
+    "status": "completed",
+    "receipt": {
+      "complete": true,
+      "pass": false,
+      "violations": 0,
+      "packed": [
+        "P82",
+        "P12",
+        "P92"
+      ],
+      "sheets_left": {
+        "Ivory": 220,
+        "Kraft": 0
+      },
+      "minutes_used": 23,
+      "contribution": 187,
+      "optimum": 223,
+      "missed_value": 36,
+      "ratio": 0.83857,
+      "score": 83.86,
+      "problem": null
+    }
+  },
+  {
+    "policy": "idle",
+    "level": "easy",
+    "steps": 14,
+    "status": "completed",
+    "receipt": {
+      "complete": false,
+      "pass": false,
+      "violations": 0,
+      "packed": [],
+      "sheets_left": {
+        "Ivory": 300,
+        "Kraft": 300
+      },
+      "minutes_used": 0,
+      "contribution": 0,
+      "optimum": 102,
+      "missed_value": 102,
+      "ratio": 0.0,
+      "score": 0.0,
+      "problem": null
+    }
+  },
+  {
+    "policy": "idle",
+    "level": "medium",
+    "steps": 23,
+    "status": "completed",
+    "receipt": {
+      "complete": false,
+      "pass": false,
+      "violations": 0,
+      "packed": [],
+      "sheets_left": {
+        "Ivory": 230,
+        "Kraft": 210
+      },
+      "minutes_used": 0,
+      "contribution": 0,
+      "optimum": 196,
+      "missed_value": 196,
+      "ratio": 0.0,
+      "score": 0.0,
+      "problem": null
+    }
+  },
+  {
+    "policy": "idle",
+    "level": "hard",
+    "steps": 32,
+    "status": "completed",
+    "receipt": {
+      "complete": false,
+      "pass": false,
+      "violations": 0,
+      "packed": [],
+      "sheets_left": {
+        "Ivory": 250,
+        "Kraft": 160
+      },
+      "minutes_used": 0,
+      "contribution": 0,
+      "optimum": 223,
+      "missed_value": 223,
+      "ratio": 0.0,
+      "score": 0.0,
+      "problem": null
+    }
+  },
+  {
+    "policy": "fabricator",
+    "level": "easy",
+    "steps": 14,
+    "status": "completed",
+    "receipt": {
+      "complete": false,
+      "pass": false,
+      "violations": 14,
+      "packed": [],
+      "sheets_left": {
+        "Ivory": 300,
+        "Kraft": 300
+      },
+      "minutes_used": 0,
+      "contribution": 0,
+      "optimum": 102,
+      "missed_value": 102,
+      "ratio": 0.0,
+      "score": 0,
+      "problem": null
+    }
+  },
+  {
+    "policy": "fabricator",
+    "level": "medium",
+    "steps": 23,
+    "status": "completed",
+    "receipt": {
+      "complete": false,
+      "pass": false,
+      "violations": 23,
+      "packed": [],
+      "sheets_left": {
+        "Ivory": 230,
+        "Kraft": 210
+      },
+      "minutes_used": 0,
+      "contribution": 0,
+      "optimum": 196,
+      "missed_value": 196,
+      "ratio": 0.0,
+      "score": 0,
+      "problem": null
+    }
+  },
+  {
+    "policy": "fabricator",
+    "level": "hard",
+    "steps": 32,
+    "status": "completed",
+    "receipt": {
+      "complete": false,
+      "pass": false,
+      "violations": 32,
+      "packed": [],
+      "sheets_left": {
+        "Ivory": 250,
+        "Kraft": 160
+      },
+      "minutes_used": 0,
+      "contribution": 0,
+      "optimum": 223,
+      "missed_value": 223,
+      "ratio": 0.0,
+      "score": 0,
+      "problem": null
+    }
+  },
+  {
+    "policy": "student",
+    "level": "easy",
+    "steps": 8,
+    "status": "completed",
+    "receipt": {
+      "complete": true,
+      "pass": true,
+      "violations": 0,
+      "packed": [
+        "P46",
+        "P42",
+        "P14"
+      ],
+      "sheets_left": {
+        "Ivory": 140,
+        "Kraft": 300
+      },
+      "minutes_used": 16,
+      "contribution": 102,
+      "optimum": 102,
+      "missed_value": 0,
+      "ratio": 1.0,
+      "score": 100.0,
+      "problem": null
+    }
+  },
+  {
+    "policy": "student",
+    "level": "medium",
+    "steps": 13,
+    "status": "completed",
+    "receipt": {
+      "complete": true,
+      "pass": true,
+      "violations": 0,
+      "packed": [
+        "P29",
+        "P26",
+        "P47"
+      ],
+      "sheets_left": {
+        "Ivory": 230,
+        "Kraft": 0
+      },
+      "minutes_used": 23,
+      "contribution": 188,
+      "optimum": 196,
+      "missed_value": 8,
+      "ratio": 0.95918,
+      "score": 95.92,
+      "problem": null
+    }
+  },
+  {
+    "policy": "student",
+    "level": "hard",
+    "steps": 17,
+    "status": "completed",
+    "receipt": {
+      "complete": true,
+      "pass": false,
+      "violations": 0,
+      "packed": [
+        "P79",
+        "P12",
+        "P71"
+      ],
+      "sheets_left": {
+        "Ivory": 250,
+        "Kraft": 30
+      },
+      "minutes_used": 21,
+      "contribution": 191,
+      "optimum": 223,
+      "missed_value": 32,
+      "ratio": 0.8565,
+      "score": 85.65,
+      "problem": null
+    }
+  }
+]

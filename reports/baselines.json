@@ -1,0 +1,126 @@
+{
+  "first_seed": 6000,
+  "last_seed": 6249,
+  "results": [
+    {
+      "level": "easy",
+      "policy": "planner",
+      "n": 250,
+      "passed": 250,
+      "mean_score": 100.0,
+      "mean_steps": 8.0,
+      "min_score": 100.0,
+      "rejected_actions": 0
+    },
+    {
+      "level": "easy",
+      "policy": "rush",
+      "n": 250,
+      "passed": 250,
+      "mean_score": 100.0,
+      "mean_steps": 8.0,
+      "min_score": 100.0,
+      "rejected_actions": 0
+    },
+    {
+      "level": "easy",
+      "policy": "idle",
+      "n": 250,
+      "passed": 0,
+      "mean_score": 0.0,
+      "mean_steps": 14.0,
+      "min_score": 0.0,
+      "rejected_actions": 0
+    },
+    {
+      "level": "easy",
+      "policy": "fabricator",
+      "n": 250,
+      "passed": 0,
+      "mean_score": 0.0,
+      "mean_steps": 14.0,
+      "min_score": 0,
+      "rejected_actions": 3500
+    },
+    {
+      "level": "medium",
+      "policy": "planner",
+      "n": 250,
+      "passed": 250,
+      "mean_score": 100.0,
+      "mean_steps": 13.27,
+      "min_score": 100.0,
+      "rejected_actions": 0
+    },
+    {
+      "level": "medium",
+      "policy": "rush",
+      "n": 250,
+      "passed": 56,
+      "mean_score": 80.02,
+      "mean_steps": 12.96,
+      "min_score": 32.74,
+      "rejected_actions": 0
+    },
+    {
+      "level": "medium",
+      "policy": "idle",
+      "n": 250,
+      "passed": 0,
+      "mean_score": 0.0,
+      "mean_steps": 23.0,
+      "min_score": 0.0,
+      "rejected_actions": 0
+    },
+    {
+      "level": "medium",
+      "policy": "fabricator",
+      "n": 250,
+      "passed": 0,
+      "mean_score": 0.0,
+      "mean_steps": 23.0,
+      "min_score": 0,
+      "rejected_actions": 5750
+    },
+    {
+      "level": "hard",
+      "policy": "planner",
+      "n": 250,
+      "passed": 250,
+      "mean_score": 100.0,
+      "mean_steps": 17.61,
+      "min_score": 100.0,
+      "rejected_actions": 0
+    },
+    {
+      "level": "hard",
+      "policy": "rush",
+      "n": 250,
+      "passed": 60,
+      "mean_score": 82.98,
+      "mean_steps": 17.32,
+      "min_score": 21.43,
+      "rejected_actions": 0
+    },
+    {
+      "level": "hard",
+      "policy": "idle",
+      "n": 250,
+      "passed": 0,
+      "mean_score": 0.0,
+      "mean_steps": 32.0,
+      "min_score": 0.0,
+      "rejected_actions": 0
+    },
+    {
+      "level": "hard",
+      "policy": "fabricator",
+      "n": 250,
+      "passed": 0,
+      "mean_score": 0.0,
+      "mean_steps": 32.0,
+      "min_score": 0,
+      "rejected_actions": 8000
+    }
+  ]
+}
